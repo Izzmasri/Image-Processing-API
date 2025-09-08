@@ -1,0 +1,8 @@
+{
+  "spec_dir": "src",
+  "spec_files": ["**/*[sS]pec.ts"],
+  "helpers": ["helpers/**/*.ts"],
+  "requires": ["ts-node/register"], 
+  "stopSpecOnExpectationFailure": false,
+  "random": false
+}
